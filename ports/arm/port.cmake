@@ -37,6 +37,7 @@ set(PORT_SOURCE
     ${PORT_DIR}/libs/CMSIS-NN/Source/ConvolutionFunctions/arm_depthwise_conv_s8.c
     ${PORT_DIR}/libs/CMSIS-NN/Source/ConvolutionFunctions/arm_depthwise_conv_s8_opt.c
     ${PORT_DIR}/libs/CMSIS-NN/Source/ConvolutionFunctions/arm_nn_mat_mult_kernel_s8_s16.c
+    ${PORT_DIR}/libs/CMSIS-NN/Source/SoftmaxFunctions/arm_softmax_s8.c
     ${PORT_DIR}/libs/CMSIS-NN/Source/ConvolutionFunctions/arm_nn_mat_mult_s8.c
     ${PORT_DIR}/libs/CMSIS-NN/Source/FullyConnectedFunctions/arm_fully_connected_s8.c
     ${PORT_DIR}/libs/CMSIS-NN/Source/SoftmaxFunctions/arm_nn_softmax_common_s8.c
